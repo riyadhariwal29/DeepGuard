@@ -60,3 +60,22 @@ BCA, Silver Oak University
 
 ## Dataset Source
 [140K Real and Fake Faces – Kaggle](https://www.kaggle.com/datasets/xhlulu/140k-real-and-fake-faces)
+## Project Results
+
+### Baseline CNN
+![Baseline CNN Accuracy](Baseline_CNN_Accuracy.png)
+
+![Baseline CNN Loss](Baseline_CNN_Loss.png)
+
+### Fine-Tuned MobileNetV2
+![MobileNetV2 Accuracy](MobileNet_Finetuned_accuracy.png)
+
+![MobileNetV2 Loss](MobileNet_Finetuned_loss.png)
+
+### Final Evaluation
+![Confusion Matrix](MobileNet_Confusion_Matrix.png)
+
+![Classification Report](MobileNet_Finetuned_Evaluation.png)
+
+### Live Demo
+![DeepGuard Live Demo](DeepGuard_Live_Demo.png)
